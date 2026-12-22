@@ -1,5 +1,9 @@
 # MatchKraft MCP Server
 
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-listed-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=matchkraft)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3fb950)](LICENSE)
+[![Website](https://img.shields.io/badge/Website-matchkraft.com-8957e5)](https://www.matchkraft.com)
+
 Connect any MCP-compatible AI client — Claude, Claude Code, Cursor, and others —
 directly to [MatchKraft](https://www.matchkraft.com)'s B2B email data tools.
 **Verify emails, find business emails, and scan domains** from inside your AI
@@ -101,6 +105,9 @@ Once connected, just ask your assistant in plain language:
 Hosted and maintained by [MatchKraft](https://www.matchkraft.com). The server
 implementation is proprietary; this repository provides the connection details
 and the MCP registry manifest (`server.json`).
+
+Listed on the official [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=matchkraft)
+as `io.github.MatchKraft/matchkraft-mcp`.
 
 ## License
 
