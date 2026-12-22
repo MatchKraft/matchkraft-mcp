@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.matchkraft/matchkraft-mcp",
+  "title": "MatchKraft",
+  "description": "Verify emails, find B2B email addresses, and scan domains with MatchKraft — a B2B data-quality platform focused on accuracy and deliverability.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.matchkraft.com",
+  "repository": {
+    "url": "https://github.com/MatchKraft/matchkraft-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.matchkraft.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your MatchKraft API key as a bearer token. Enter the value as: Bearer YOUR_MATCHKRAFT_API_KEY (get your key at https://app.matchkraft.com).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
