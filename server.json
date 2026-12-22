@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.matchkraft/matchkraft-mcp",
+  "name": "io.github.MatchKraft/matchkraft-mcp",
   "title": "MatchKraft",
   "description": "MatchKraft email tools: verify emails, find B2B emails, and scan domains.",
   "version": "1.0.0",
